@@ -59,7 +59,7 @@ git clone https://github.com/allanfox210-hub/yy-fox-ai-video-prompting.git ~/.ag
 ```
 
 ### Option 3: Download the Formatted PDF Handbook
-For directors, editors, and video creators who want a standalone reference guide, download the PDF handbook from **[Releases](https://github.com/allanfox210-hub/yy-fox-ai-video-prompting/releases)**.
+For directors, editors, and video creators who want a standalone reference guide, download the **YuanYing Video Production Experience & Advanced Vocabulary Handbook (PDF)** from **[Releases](https://github.com/allanfox210-hub/yy-fox-ai-video-prompting/releases)**.
 
 ---
 

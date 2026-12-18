@@ -58,7 +58,7 @@ git clone https://github.com/allanfox210-hub/yy-fox-ai-video-prompting.git ~/.ag
 ```
 
 ### 方式三：非开发者 / 视频创作者直接下载 PDF 手册
-前往本仓库右侧 **[Releases](https://github.com/allanfox210-hub/yy-fox-ai-video-prompting/releases)** 下载《元映视觉 · AI 视频提示词工程高阶专业词汇手册（PDF 排版版）》，开箱即阅。
+前往本仓库右侧 **[Releases](https://github.com/allanfox210-hub/yy-fox-ai-video-prompting/releases)** 下载《元映视频制作经验及高阶词汇手册（PDF 排版版）》，开箱即阅。
 
 ### 对话触发示例
 安装后，直接对你的 AI Agent 说：
