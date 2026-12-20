@@ -86,5 +86,11 @@ yy-fox-ai-video-prompting/
 
 **YuanYing Visual (元映视觉)** is a **visual marketing & growth service provider based in Chengdu, China**, backed by **20 years of hands-on video production and filmmaking expertise**. We combine cinema-grade visual storytelling with modern AI video production workflows to drive measurable brand growth.
 
+### Business Inquiries
+- **Services**: Brand Commercial Films · Custom AI Video Workflows · Visual Marketing Growth
+- **Contact**: WeChat `16100561` | Email `allanfox210@gmail.com`
+
+---
+
 - **Authors**: Allan (YY-Fox) & Antigravity
 - **License**: [MIT License](./LICENSE) — Stars, Forks, and contributions are welcome!

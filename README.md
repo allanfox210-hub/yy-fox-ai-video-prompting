@@ -91,5 +91,11 @@ yy-fox-ai-video-prompting/
 
 **元映视觉**是位于**中国成都**的一家**视觉营销增长服务商**，深耕视频与影视制作领域 **20 年**，专注以电影级视觉表达与前沿 AI 视频工作流驱动品牌增长与商业转化。
 
+### 商业合作 / Business Inquiries
+- **服务方向**：品牌商业视频 / AI 视频工作流定制 / 视觉营销增长
+- **联系我们**：微信 `16100561` ｜ 邮箱 `allanfox210@gmail.com`
+
+---
+
 - **作者**：Allan（YY-Fox）& Antigravity
 - **开源协议**：[MIT License](./LICENSE) — 欢迎 Star、Fork 与在团队内部自由使用
